@@ -1,0 +1,479 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GROUP WEBSITE</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #E6E6FA;
+}
+
+/* HEADER */
+header {
+    background-color: #663399;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: #E6E6FA;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown button {
+    background-color: #E6E6FA;
+    color: #663399;
+    border: none;
+    padding: 15px 20px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.dropdown button:hover,
+.dropdown.show button {
+    background-color: #9370DB;
+    color: white;
+}
+
+/* DROPDOWN CONTENT */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    z-index: 10;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 12px;
+    color: #663399;
+    text-decoration: none;
+}
+
+.dropdown-content a:hover {
+    background-color: #9370DB;
+    color: white;
+}
+
+.dropdown.show .dropdown-content {
+    display: block;
+}
+
+/* MAIN CONTAINER */
+.container {
+    display: flex;
+    min-height: 350px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    background-color: #D8BFD8;
+    padding: 15px;
+    flex-shrink: 0;
+}
+
+.sidebar a {
+    display: block;
+    color: #663399;
+    text-decoration: none;
+    padding: 12px;
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+
+.sidebar a:hover,
+.sidebar a.selected {
+    background-color: #9370DB;
+    color: white;
+}
+
+/* CONTENT AREA */
+.content {
+    flex: 1;
+    background-color: white;
+    padding: 25px;
+    min-width: 0;
+}
+
+/* PERSONAL WEBSITE SECTION */
+.personal-section {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* PICTURE */
+.personal-section img {
+    width: 130px;
+    height: 150px;
+    object-fit: cover;
+    border: 4px solid #9370DB;
+    border-radius: 8px;
+}
+
+/* PERSONAL TEXT */
+.personal-text {
+    flex: 1;
+    min-width: 180px;
+}
+
+.personal-text h2 {
+    color: #663399;
+    margin-top: 0;
+}
+
+.personal-text p {
+    color: #444444;
+    line-height: 1.6;
+}
+
+/* GOOD BYE */
+.goodbye {
+    text-align: center;
+    padding: 50px 10px;
+}
+
+.goodbye h2 {
+    color: #663399;
+    font-size: 30px;
+}
+
+/* CONTENT HEADINGS */
+.content h2 {
+    color: #663399;
+}
+
+/* FOOTER */
+footer {
+    background-color: #663399;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* MOBILE RESPONSIVE */
+@media screen and (max-width: 600px) {
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .dropdown-content {
+        position: static;
+    }
+
+    .personal-section {
+        gap: 15px;
+    }
+
+    .personal-section img {
+        width: 110px;
+        height: 130px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>SDIHS</h1>
+    <h3>Santo Domingo Integrated High School</h3>
+    <p>Brgy. Santo Domingo, Santa Rosa City, Laguna</p>
+</header>
+
+<!-- NAVIGATION BAR -->
+<nav>
+
+    <!-- HOME -->
+    <div class="dropdown">
+        <button onclick="showPage('home')">Home</button>
+    </div>
+
+    <!-- TERM 1 -->
+    <div class="dropdown">
+        <button onclick="toggleMenu(this)">Term 1 &#9662;</button>
+
+        <div class="dropdown-content">
+            <a href="DigitalArt.html">Digital Art</a>
+        </div>
+    </div>
+
+    <!-- TERM 2 -->
+    <div class="dropdown">
+        <button onclick="toggleMenu(this)">Term 2 &#9662;</button>
+
+        <div class="dropdown-content">
+
+            <a href="http://127.0.0.1:20731/main/0/storage/emulated/0/ACTIVITIES%20IN%20A%20FOLDER/CORRECT.html">Activity 1: Working with Elements</a>
+
+            <a href="http://127.0.0.1:20731/main/0/storage/emulated/0/ACTIVITIES%20IN%20A%20FOLDER/RODELASYLLA.html">Activity 2: Working with Attributes</a>
+
+            <a href="http://127.0.0.1:20731/main/0/storage/emulated/0/ACTIVITIES%20IN%20A%20FOLDER/1%20-%20Copy.html">Activity 3: Images</a>
+
+            <a href="http://127.0.0.1:20731/main/0/storage/emulated/0/ACTIVITIES%20IN%20A%20FOLDER/RODELASYLLA%20-%20Copy.html">Activity 4: Borders</a>
+
+            <a href="http://127.0.0.1:20731/main/0/storage/emulated/0/ACTIVITIES%20IN%20A%20FOLDER/LINKS%20AND%20BUTTONS%20%20-%20Copy.html">Activity 5: Links</a>
+
+            <a href="http://127.0.0.1:20731/main/0/storage/emulated/0/ACTIVITIES%20IN%20A%20FOLDER/LINKS%20AND%20BUTTONS%20%20-%20Copy.html">Activity 6: Buttons</a>
+
+            <a href="http://127.0.0.1:20731/main/0/storage/emulated/0/ACTIVITIES%20IN%20A%20FOLDER/list.html">Activity 7: List</a>
+
+            <a href="http://127.0.0.1:20731/main/0/storage/emulated/0/ACTIVITIES%20IN%20A%20FOLDER/schedule.html">Activity 8: Table</a>
+
+            <a href="http://127.0.0.1:20731/main/0/storage/emulated/0/ACTIVITIES%20IN%20A%20FOLDER/alignment.html">Activity 9: Alignment</a>
+
+            <a href="http://127.0.0.1:20731/main/0/storage/emulated/0/ACTIVITIES%20IN%20A%20FOLDER/ani1.html">Activity 10: Animation</a>
+
+        </div>
+    </div>
+
+    <!-- TERM 3 -->
+    <div class="dropdown">
+        <button onclick="showPage('goodbye')">Term 3</button>
+    </div>
+
+    <!-- ABOUT -->
+    <div class="dropdown">
+        <button onclick="toggleMenu(this)">About &#9662;</button>
+
+        <div class="dropdown-content">
+            <a href="https://www.facebook.com/ylla.jane.buntoran.rodelas"
+               target="_blank">
+                FB Link
+            </a>
+        </div>
+    </div>
+
+</nav>
+
+<!-- MAIN CONTAINER -->
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <a onclick="showInfo('mission', this)">Mission</a>
+
+        <a onclick="showInfo('vision', this)">Vision</a>
+
+        <a onclick="showInfo('values', this)">Core Values</a>
+
+        <a onclick="showInfo('philosophy', this)">Philosophy</a>
+
+    </div>
+
+    <!-- CONTENT AREA -->
+    <div class="content" id="content">
+
+        <!-- WELCOME SDIHS -->
+        <div class="personal-section">
+
+            <div class="personal-text">
+
+                <h2>WELCOME SDIHS!</h2>
+
+                <p>
+                    Batang Santo likas na mabait, matalino at aktibo!.
+                </p>
+
+                <p>
+                    School for talented Students.
+                </p>
+
+                <p>
+                    <b>10 - Kanlaon</b>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>© RODELAS YLLA JANE</p>
+</footer>
+
+<script>
+
+/* CLOSE ALL DROPDOWNS */
+function closeMenus() {
+    document.querySelectorAll(".dropdown").forEach(function(menu) {
+        menu.classList.remove("show");
+    });
+}
+
+/* TOGGLE DROPDOWN */
+function toggleMenu(button) {
+    let parent = button.parentElement;
+    let isOpen = parent.classList.contains("show");
+
+    closeMenus();
+
+    if (!isOpen) {
+        parent.classList.add("show");
+    }
+}
+
+/* CLOSE DROPDOWNS WHEN CLICKING OUTSIDE */
+document.addEventListener("click", function(event) {
+    if (!event.target.closest(".dropdown")) {
+        closeMenus();
+    }
+});
+
+/* HOME AND TERM 3 */
+function showPage(page) {
+
+    closeMenus();
+
+    document.querySelectorAll(".sidebar a").forEach(function(link) {
+        link.classList.remove("selected");
+    });
+
+    let content = document.getElementById("content");
+
+    if (page === "home") {
+
+        content.innerHTML = `
+            <div class="personal-section">
+
+                <div class="personal-text">
+
+                    <h2>WELCOME SDIHS!</h2>
+
+                    <p>
+                        Batang Santo likas na mabait, matalino at aktibo!.
+                    </p>
+
+                    <p>
+                        School for talented Students.
+                    </p>
+
+                    <p>
+                        <b>10 - Kanlaon</b>
+                    </p>
+
+                </div>
+
+            </div>
+        `;
+    }
+
+    else if (page === "goodbye") {
+
+        content.innerHTML = `
+            <div class="goodbye">
+                <h2>GOOD BYE</h2>
+            </div>
+        `;
+    }
+}
+
+/* MISSION, VISION, CORE VALUES, PHILOSOPHY */
+function showInfo(section, clickedLink) {
+
+    closeMenus();
+
+    document.querySelectorAll(".sidebar a").forEach(function(link) {
+        link.classList.remove("selected");
+    });
+
+    clickedLink.classList.add("selected");
+
+    let content = document.getElementById("content");
+
+    if (section === "mission") {
+
+        content.innerHTML = `
+            <h2>Mission</h2>
+            <p>
+                The official mission of the Department of Education (DepEd)
+                in the Philippines is to protect and promote the right of
+                every Filipino to quality, equitable, culture-based,
+                and complete basic education.
+            </p>
+        `;
+    }
+
+    else if (section === "vision") {
+
+        content.innerHTML = `
+            <h2>Vision</h2>
+            <p>
+                The official vision aims to develop patriotic,
+                value-driven, and competent Filipinos.
+            </p>
+        `;
+    }
+
+    else if (section === "values") {
+
+        content.innerHTML = `
+            <h2>Core Values</h2>
+            <p>
+                Maka-Diyos<br>
+                Maka-tao<br>
+                Makakalikasan<br>
+                Makabansa
+            </p>
+        `;
+    }
+
+    else if (section === "philosophy") {
+
+        content.innerHTML = `
+            <h2>Philosophy</h2>
+            <p>
+                Progressivism<br>
+                Essentialism<br>
+                Constructivism<br>
+                Reconstructionism<br>
+                Existentialism
+            </p>
+        `;
+    }
+}
+
+</script>
+
+</body>
+</html>
